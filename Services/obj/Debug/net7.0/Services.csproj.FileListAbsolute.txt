@@ -1,0 +1,12 @@
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\bin\Debug\net7.0\Services.deps.json
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\bin\Debug\net7.0\Services.dll
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\bin\Debug\net7.0\Services.pdb
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\obj\Debug\net7.0\Services.csproj.AssemblyReference.cache
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\obj\Debug\net7.0\Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\obj\Debug\net7.0\Services.AssemblyInfoInputs.cache
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\obj\Debug\net7.0\Services.AssemblyInfo.cs
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\obj\Debug\net7.0\Services.csproj.CoreCompileInputs.cache
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\obj\Debug\net7.0\Services.dll
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\obj\Debug\net7.0\refint\Services.dll
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\obj\Debug\net7.0\Services.pdb
+C:\Users\yanga\OneDrive\Área de Trabalho\ASSEMBLY\FinalProject\FinalProject\Services\obj\Debug\net7.0\ref\Services.dll
